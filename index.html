@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portable Monitor Quick Start</title>
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f172a; --text:#e5e7eb; --muted:#9ca3af;
+  --border:rgba(255,255,255,.08); --shadow:0 14px 34px rgba(0,0,0,.35); --radius:16px;
+}
+*{box-sizing:border-box} html,body{height:100%}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);
+  background:radial-gradient(900px 500px at 10% -10%,rgba(34,211,238,.12),transparent 60%),
+             radial-gradient(900px 500px at 110% 0%,rgba(167,139,250,.10),transparent 50%),#0f172a;}
+.container{width:min(1200px,92%);margin:0 auto}
+header{position:sticky;top:0;z-index:40;backdrop-filter:blur(8px);
+  background:linear-gradient(180deg,rgba(15,23,42,.95),rgba(15,23,42,.65));border-bottom:1px solid var(--border)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.nav a{margin-left:16px;color:var(--text);opacity:.85;text-decoration:none}
+.pill{display:inline-flex;gap:8px;padding:6px 10px;border:1px solid var(--border);border-radius:999px;color:var(--muted);
+  background:rgba(255,255,255,.03);font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(12,1fr)}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.02));border:1px solid var(--border);
+  border-radius:var(--radius);box-shadow:var(--shadow)}
+.card.pad{padding:18px}
+.imgbox{aspect-ratio:16/9;width:100%;border-radius:calc(var(--radius)-2px);overflow:hidden;background:#111827;display:block}
+.imgbox img{width:100%;height:100%;object-fit:contain;background-color:#0f172a;display:block}
+footer{color:var(--muted);border-top:1px solid var(--border);padding:28px 0 48px;text-align:center;margin-top:24px}
+.col-12{grid-column:span 12}.col-6{grid-column:span 6}
+@media(max-width:900px){.col-6{grid-column:span 12}}
+h1{font-size:clamp(28px,5.2vw,42px);margin:10px 0 8px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+h2{margin:0 0 8px}
+.lead{color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <strong>Portable Monitor Guide</strong>
+    <nav>
+      <a href="#step1">Step 1</a>
+      <a href="#step2">Step 2</a>
+      <a href="#step3">Step 3</a>
+      <a href="#troubleshoot">Troubleshoot</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" style="padding:20px 0">
+  <!-- Hero (text only to avoid duplicate images) -->
+  <section class="grid">
+    <div class="card pad col-12">
+      <span class="pill">Quick Start — Get set up in 60 seconds</span>
+      <h1>Connect a Portable Monitor with HDMI or USB‑C</h1>
+      <p class="lead">Use this one‑page guide to power and connect your portable monitor. Works for laptops, PCs, and game consoles.</p>
+    </div>
+  </section>
+
+  <!-- Step 1: Power -->
+  <section class="grid" id="step1">
+    <div class="card pad col-6">
+      <h2>Step 1 — Power the Monitor</h2>
+      <ul>
+        <li>Use the USB‑C → USB cable to power the monitor.</li>
+        <li>Connect <strong>USB‑C</strong> to the monitor and <strong>USB</strong> to your laptop/PC.</li>
+        <li>If your laptop doesn’t provide enough power, use a USB‑C charger on the monitor’s PD port.</li>
+      </ul>
+    </div>
+    <figure class="card imgbox col-6"><img src="assets/step1.jpg" alt="Power: USB‑C to USB"></figure>
+  </section>
+
+  <!-- Step 2: HDMI -->
+  <section class="grid" id="step2">
+    <div class="card pad col-6">
+      <h2>Step 2 — HDMI Connection</h2>
+      <ul>
+        <li>Connect your device’s <strong>HDMI OUT</strong> to the monitor’s <strong>HDMI IN</strong>.</li>
+        <li>On the monitor, select <strong>Input → HDMI</strong>.</li>
+        <li>On your device, choose <strong>Extend</strong> or <strong>Duplicate</strong>.</li>
+      </ul>
+    </div>
+    <figure class="card imgbox col-6"><img src="assets/step2.jpg" alt="HDMI to HDMI"></figure>
+  </section>
+
+  <!-- Step 3: USB‑C to USB‑C -->
+  <section class="grid" id="step3">
+    <div class="card pad col-6">
+      <h2>Step 3 — USB‑C ↔ USB‑C (Single Cable)</h2>
+      <ul>
+        <li>Connect a Type‑C cable between your device and the monitor’s <em>USB‑C (Display)</em> port.</li>
+        <li>If the monitor does not power on, connect a Type‑C charger to the <em>USB‑C (PD)</em> port.</li>
+        <li>Ensure your device supports <strong>DisplayPort Alt Mode</strong> for video output.</li>
+      </ul>
+    </div>
+    <figure class="card imgbox col-6"><img src="assets/step3.jpg" alt="USB‑C to USB‑C"></figure>
+  </section>
+
+  <!-- Troubleshooting -->
+  <section class="grid" id="troubleshoot">
+    <div class="card pad col-12">
+      <h2>Troubleshooting</h2>
+      <div class="grid" style="grid-template-columns: repeat(3, 1fr); gap: 16px">
+        <div>
+          <p><strong>No Signal</strong></p>
+          <ul style="margin:0; padding-left:18px; line-height:1.6;">
+            <li>Select the correct input (HDMI or Type‑C).</li>
+            <li>Verify your USB‑C port supports <em>DisplayPort Alt Mode</em>.</li>
+            <li>Try another cable; not all Type‑C cables carry video.</li>
+          </ul>
+        </div>
+        <div>
+          <p><strong>Powers Off / Flickers</strong></p>
+          <ul style="margin:0; padding-left:18px; line-height:1.6;">
+            <li>Use a stronger charger (≥15W) on the PD port.</li>
+            <li>Reduce monitor brightness to lower power draw.</li>
+          </ul>
+        </div>
+        <div>
+          <p><strong>Wrong Size / Blurry</strong></p>
+          <ul style="margin:0; padding-left:18px; line-height:1.6;">
+            <li>Match the monitor’s <strong>native resolution</strong>.</li>
+            <li>Use <strong>Extend</strong> mode for independent scaling.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="grid" id="faq">
+    <div class="card pad col-12">
+      <h2>FAQ</h2>
+      <details open><summary><strong>Can I power the monitor from my laptop?</strong></summary><p>Yes, if the laptop’s USB‑C port supports Power Delivery. Otherwise, use a wall adapter.</p></details>
+      <details><summary><strong>Do I need drivers?</strong></summary><p>No—Windows, macOS, Linux, and Android detect it as a standard external display.</p></details>
+      <details><summary><strong>Type‑C cable shows no video?</strong></summary><p>Either the device port or the cable lacks DisplayPort Alt Mode. Use HDMI instead.</p></details>
+      <details><summary><strong>Can I use it with a game console?</strong></summary><p>Yes. Connect via HDMI and power the monitor through USB‑C.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Portable Monitor Setup</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
